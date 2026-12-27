@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "2.2.7",
-  "url": "https://github.com/nn5414/aod-always/releases/download/v2.2.7/AOD-Always.apk",
-  "note": "首个公开版本"
+  "versionCode": 39,
+  "versionName": "2.2.8",
+  "url": "https://github.com/nn5414/aod-always/releases/download/v2.2.8/AOD-Always.apk",
+  "note": "修复检查更新解码失败"
 }
